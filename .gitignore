@@ -1,0 +1,17 @@
+node_modules/
+keys/
+data/
+dist/
+*.pem.key
+*_private.pem
+*.jks
+*.db
+*.db-*
+*.log
+android/build/
+android/vendor/
+android/toolchain/*
+!android/toolchain/stubsrc/
+tools/nsis/
+tmp/
+__pycache__/

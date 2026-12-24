@@ -1,0 +1,14 @@
+/* © 2026 Lava Tools — MIT License (see LICENSE) */
+/* نقطة البيع: تملأ مساحة الصفحة مثل البرنامج الحالي (الألوان والكلاسات من theme.css نفسه) */
+.pos-root { margin: -1.25rem -1.5rem -3rem; }
+.pos-full { height: 100vh; }
+.pos-grid-min { min-width: 940px; }
+.pos-row { position: absolute; top: 0; left: 0; width: 100%; }
+.pos-num::-webkit-outer-spin-button, .pos-num::-webkit-inner-spin-button { margin: 0; }
+.pos-modal-root { position: relative; z-index: 100; }
+@media (max-width: 900px) {
+  .pos-root { margin: -1rem -.75rem -3rem; }
+  .pos-full { height: calc(100vh - 3.5rem); }
+  .pos-sticky { top: 3.5rem !important; }
+}
+@media print { .pos-root { margin: 0; } }

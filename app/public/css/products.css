@@ -1,0 +1,7 @@
+/* © 2026 Lava Tools — MIT License (see LICENSE) */
+/* صفحة المنتجات مثل البرنامج الحالي: تملأ ارتفاع الشاشة على الديسكتوب فيمتد الجدول للأسفل بلا فراغ
+   (الألوان والكلاسات من theme.css نفسه؛ هنا ما يخص تخطيط هذه الصفحة فقط) */
+@media (min-width: 768px) {
+  .prod-root { height: calc(100vh - 4.25rem); }
+}
+.prod-row { height: 72px; }
